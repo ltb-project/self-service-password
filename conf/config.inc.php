@@ -332,6 +332,19 @@ $notify_on_change = false;
 # Notify users of password expiration (requires periodic execution of the script)
 $notify_password_expiration = true;
 $notify_password_expiration_days = array(1, 5, 10, 30);
+# Notify users to register their question/answer or mobile
+# each mandatory attribute would be notified by mail
+# if the attribute is not filled yet
+$notify_register = [
+    "mobile" => [ "mandatory" => false,
+                  "attribute" => "mobile",
+                  "url" => $reset_url . "?action=setattributes"],
+    "question" => [ "mandatory" => false,
+                    "attribute" => "info",
+                    "url" => $reset_url . "?action=setquestions"]
+];
+# Minimum number of optional attributes to fill in the notify_register list
+$notify_register_minimum_optional = 0;
 # PHPMailer configuration (see https://github.com/PHPMailer/PHPMailer)
 $mail_sendmailpath = '/usr/sbin/sendmail';
 $mail_protocol = 'smtp';
