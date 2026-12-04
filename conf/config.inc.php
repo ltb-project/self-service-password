@@ -332,6 +332,9 @@ $notify_on_change = false;
 # Notify users of password expiration (requires periodic execution of the script)
 $notify_password_expiration = true;
 $notify_password_expiration_days = array(1, 5, 10, 30);
+# Notify users to register their question/answer
+$notify_register_question_answer = true;
+$notify_register_question_answer_html_body = true;
 # PHPMailer configuration (see https://github.com/PHPMailer/PHPMailer)
 $mail_sendmailpath = '/usr/sbin/sendmail';
 $mail_protocol = 'smtp';
