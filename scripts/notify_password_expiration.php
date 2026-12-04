@@ -284,7 +284,7 @@ foreach ($notify_password_expiration_days as $days) {
     fwrite(STDOUT, "- Entries expiring in $days days: ".$stats['will_expire_entries'][$days]."\n");
 }
 fwrite(STDOUT, "- Will expire later entries: ".$stats['will_expire_later_entries']."\n");
-fwrite(STDOUT, "- Mails succesfully sent: ".$stats['mail_sent']."\n");
+fwrite(STDOUT, "- Mails successfully sent: ".$stats['mail_sent']."\n");
 fwrite(STDOUT, "- Mails in error: ".$stats['mail_in_error']."\n");
 
 exit(0);
