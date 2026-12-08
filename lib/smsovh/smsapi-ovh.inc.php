@@ -74,10 +74,14 @@ class smsOVH
                            $endpoint,
                            $consumer_key );
 
-        $accounts = $Sms->getAccounts();
+        $ovh = new \Ovh\Api( $applicationKey,
+                             $applicationSecret,
+                             $endpoint,
+                             $consumer_key );
+
         // Set the account you will use
-        // print_r($accounts);
-        $Sms->setAccount($accounts[0]);
+        $accounts = $ovh->get('/sms');
+        $account = $accounts[0];
 
         // Get declared senders
         $sender=NULL;
@@ -85,7 +89,7 @@ class smsOVH
             $sender = $this->ovh_smssender;
         }
         if ($sender === NULL) {
-            $senders = $Sms->getSenders();
+            $senders = $ovh->get('/sms/' . $account . '/senders');
             $sender = $senders[0];
         }
 
@@ -93,18 +97,21 @@ class smsOVH
         $mobile = preg_replace('/[^0-9\+]/','',$mobile);
         if ( !preg_match('/^\+/',$mobile) ) {
             if ( preg_match('/^00/',$mobile) ) {
-                $mobile=preg_replace('^00','+');
+                $mobile=preg_replace('/^00/','+',$mobile);
             }
             if ( preg_match('/^0/',$mobile) ) {
                 $mobile=preg_replace('/^0/','+33',$mobile);
             }
         }
-        // Create a new message
-        $Message = $Sms->createMessage();
-        $Message->setSender($sender);
-        $Message->addReceiver($mobile);
-        $Message->setIsMarketing(false);
-        return $Message->send($message);
+
+        // Send the message
+        return $ovh->post('/sms/' . $account . '/jobs', array(
+            'message' => $message,
+            'sender' => $sender,
+            'receivers' => array($mobile),
+            'noStopClause' => true,
+            'senderForResponse' => false,
+        ));
 
         # PHP code
         # ...
