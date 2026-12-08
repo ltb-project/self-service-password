@@ -69,11 +69,6 @@ class smsOVH
         $consumer_key=$this->ovh_consumerkey;
         error_log("OVH: $applicationKey $applicationSecret $consumer_key $this->ovh_smssender");
         // print_r($config);
-        $Sms = new \Ovh\Sms\SmsApi( $applicationKey,
-                           $applicationSecret,
-                           $endpoint,
-                           $consumer_key );
-
         $ovh = new \Ovh\Api( $applicationKey,
                              $applicationSecret,
                              $endpoint,
