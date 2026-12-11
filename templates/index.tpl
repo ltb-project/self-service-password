@@ -8,7 +8,7 @@
         {/if}
         {if $logo }
         <a href="index.php">
-        <img src="{$logo}" alt="Logo" class="logo img-fluid mx-auto d-block my-4" />
+        <img src="{$logo}" alt="{$msg_img_alt_logo}" class="logo img-fluid mx-auto d-block my-4" />
         </a>
         {/if}
         {if count($dependency_errors)}

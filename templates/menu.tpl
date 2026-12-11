@@ -3,7 +3,7 @@
           <div class="container-fluid">
             <a class="navbar-brand" href="index.php{if $default_action != 'change'}?action=change{/if}">
               {if $logo_menu}
-              <img src="{$logo_menu}" alt="Logo" class="menu-logo me-2 img-fluid" />
+              <img src="{$logo_menu}" alt="{$msg_img_alt_logo_menu}" class="menu-logo me-2 img-fluid" />
               {/if}
               {$msg_title}
             </a>
