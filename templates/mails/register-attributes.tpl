@@ -1,5 +1,5 @@
 {include file="mails/header.tpl"}
-<p style="text-align:center"><img src="cid:logo" alt="logo" style="max-width:400px; margin:auto"/></p>
+<p style="text-align:center"><img src="cid:logo" alt="{$msg_img_alt_mails_register_attributes_logo}" style="max-width:400px; margin:auto"/></p>
 <p>{$msg_hello} {$mail_data.name},</p>
 {if !empty($mail_data.mandatory_attributes)}
 <p>{$msg_notifyregistermandatoryattributes}</p>
