@@ -83,7 +83,7 @@ https://raw.githubusercontent.com/ltb-project/self-service-password/master/lib/s
 Get credentials here:
 `<https://api.ovh.com/createToken/index.cgi?GET=/sms&GET=/sms/*&PUT=/sms/*&DELETE=/sms/*&POST=/sms/*>`_
 
-Go to lib/ovhsms and type:
+Go to lib/smsovh and type:
 
 .. prompt:: bash $
 
@@ -93,7 +93,7 @@ Then you can enable it in configuration:
 
 .. code-block:: php
 
-   $sms_api_lib = "lib/ovhsms/smsapi-ovh.inc.php";
+   $sms_api_lib = "lib/smsovh/smsapi-ovh.inc.php";
    $ovh_appkey="KKK";
    $ovh_appsecret="SSS";
    $ovh_consumerkey="CCC";
