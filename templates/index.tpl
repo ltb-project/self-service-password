@@ -7,9 +7,7 @@
         <div class="title alert shadow alert-success text-center"><h1>{$msg_title}</h1></div>
         {/if}
         {if $logo }
-        <a href="index.php">
         <img src="{$logo}" alt="{$msg_img_alt_logo}" class="logo img-fluid mx-auto d-block my-4" />
-        </a>
         {/if}
         {if count($dependency_errors)}
         {foreach from=$dependency_errors key=result item=result_array}
