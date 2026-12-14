@@ -75,11 +75,6 @@
                     {/foreach}
                 {/if}
               </ul>
-              <div class="my-2 my-lg-0">
-                <a href="" class="nav-link">
-                  <i class="fa fa-fw fa-house"></i> {$msg_home}</a>
-                </a>
-              </div>
             </div>
           </div>
         </div>
