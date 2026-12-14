@@ -65,7 +65,6 @@ $messages['forbiddenldapfields'] = "Votre mot de passe contient des valeurs de v
 $messages['forbiddenwords'] = "Votre mot de passe contient des mots interdits";
 $messages['getuser'] = "Trouver l'utilisateur";
 $messages['hello'] = "Bonjour";
-$messages['home'] = "Retour à l'accueil";
 $messages['img_alt_captcha'] = "image du captcha";
 $messages['img_alt_logo'] = "Logo principal de self-service-password";
 $messages['img_alt_logo_menu'] = "logo du menu";

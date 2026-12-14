@@ -64,7 +64,6 @@ $messages['forbiddenchars'] = "You password contains forbidden characters";
 $messages['forbiddenldapfields'] = "Your password contains values from your LDAP entry";
 $messages['forbiddenwords'] = "Your passwords contains forbidden words or strings";
 $messages['getuser'] = "Get user";
-$messages['home'] = "Back to Home";
 $messages['hello'] = "Hello";
 $messages['img_alt_captcha'] = "captcha image";
 $messages['img_alt_logo'] = "Self-Service-Password main logo";
