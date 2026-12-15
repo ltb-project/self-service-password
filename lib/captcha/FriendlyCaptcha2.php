@@ -51,8 +51,7 @@ class FriendlyCaptcha2
 
         $captcha_html ='
         <div class="row mb-3">
-            <div class="col-sm-4 col-form-label text-end captcha">
-            </div>
+            <label for="confirmpassword" class="col-sm-4 col-form-label text-end">'.$messages["captcha"].'</label>
             <div class="col-sm-8">
             <div class="frc-captcha" data-sitekey="'.$this->friendlycaptcha_sitekey.'"'.$endpoint.'></div>
             </div>
