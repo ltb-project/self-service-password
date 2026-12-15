@@ -38,7 +38,7 @@ class FriendlyCaptchaTest extends \PHPUnit\Framework\TestCase
 
     public function test_generate_html_captcha(): void
     {
-        $messages = array();
+        $messages = array("captcha" => "Captcha");
 
         $friendlycaptcha_apiurl = 'http://127.0.0.1/';
         $friendlycaptcha_sitekey = 'FC12345';
