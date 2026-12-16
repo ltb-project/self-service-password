@@ -35,7 +35,7 @@ cp ../lang/*      $NAME-$VERSION/lang
 cp -a ../lib/*    $NAME-$VERSION/lib
 cp -a ../rest/*   $NAME-$VERSION/rest
 cp ../scripts/*   $NAME-$VERSION/scripts
-cp ../templates/* $NAME-$VERSION/templates
+cp -a ../templates/* $NAME-$VERSION/templates
 
 # Download composer dependencies
 cp ../composer* $NAME-$VERSION

@@ -191,8 +191,41 @@ rm -rf %{ssp_cachedir}/{cache,templates_c}/*
 
 
 %changelog
-* Thu Dec 31 2026 - Clement Oudot <clem@ltb-project.org> - 1.9.0-1
-- gh#1195 Upgrade to smarty4
+
+* Wed Dec 16 2026 - David Coutadeur <david.coutadeur@gmail.com> - 1.9.0-1
+- Issues not done yet:
+-  gh#1166: Use LTB Common 0.9
+-  gh#1171: Configure list of LDAP attributes that can be used in mail templates
+-  gh#1180: Add possibility to translate information under entropy bar
+-  gh#1188: Make multi-tenancy work with language files
+-  gh#1198: OVH SMS Api
+-  gh#1204: Remove php7.4 dependency
+-  gh#1206: Unable to change the AD password after it expires
+- Issues done:
+-  gh#1152: Use new logo and background
+-  gh#998: add support for X-Forwarded-For header to log correct client IP when behind a proxy
+-  gh#1047: remider password expiration
+-  gh#1151: Reminder to register questions, mail or mobile
+-  gh#1164: Improve language management
+-  gh#1163: HTML email templates
+-  gh#1168: FriendlyCaptchav2
+-  gh#1174: CVE-2026-109618 and CVE-2026-109619
+-  gh#1177: SSH key change fails with LDAP error 20 when objectClass case differs or several keys are submitted
+-  gh#1186: PHP Warning: Undefined variable $logo in /home/clement/dev/ltb/self-service-password/conf/config.inc.php on line 343
+-  gh#1195: Upgrade to smarty4
+-  gh#1182: Improve accessibility
+- PR done:
+-  gh#1160: Use correct IP header in audit log
+-  gh#1161: Use new logo and background
+-  gh#1087: HTML Email templates
+-  gh#1167: Improve language management with English-first fallback and translation coverage reporting
+-  gh#1169: New captcha class for FriendlyCaptchav2
+-  gh#1170: Password expiration notification script
+-  gh#1181: Fix objectClass check when updating SSH keys
+-  gh#1187: Minor clarification
+-  gh#1196: 1195 upgrade to smarty4
+-  gh#1200: implementation of question/answer and mobile registering notification (#1151)
+-  gh#1207: Improve accessibility (#1182)
 
 * Wed Sep 30 2026 - Clement Oudot <clem@ltb-project.org> - 1.8.2-1
 - gh#1123: Uncaught TypeError: LDAP value must be of type string|int|bool, float given
