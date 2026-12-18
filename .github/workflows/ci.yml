@@ -14,6 +14,13 @@ jobs:
         php_version: 8.4
         command: update
         php_extensions: ldap gd mbstring xdebug
+    - name: Install OVH dependencies
+      uses: php-actions/composer@v6
+      with:
+        php_version: 8.4
+        command: install
+        working_dir: lib/smsovh
+        php_extensions: ldap gd mbstring xdebug
     - name: PHPUnit Tests for php8.4
       uses: php-actions/phpunit@v4
       env:
@@ -25,4 +32,3 @@ jobs:
         php_extensions: ldap gd mbstring xdebug
         test_suffix: Test.php
         args: --coverage-text
-
