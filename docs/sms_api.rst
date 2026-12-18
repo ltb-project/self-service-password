@@ -98,6 +98,11 @@ Then you can enable it in configuration:
    $ovh_appsecret="SSS";
    $ovh_consumerkey="CCC";
    $ovh_smssender="MYSENDER";
+   // Optional: select a specific SMS account
+   $ovh_account="sms-ACCOUNT";
+
+If ``$ovh_account`` is not set, the first account returned by OVH is used.
+The API credentials need permission to list SMS accounts in that case.
 
 Signal
 ------

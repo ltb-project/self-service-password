@@ -29,6 +29,7 @@
  * $ovh_appsecret = "YYY",
  * $ovh_consumerkey = "ZZZ",
  * //$ovh_smssender = "mysenderstring"
+ * //$ovh_account = "sms-account"
  *
  */
 
@@ -43,13 +44,15 @@ class smsOVH
     private $ovh_appsecret;
     private $ovh_consumerkey;
     private $ovh_smssender;
+    private $ovh_account;
 
-    public function __construct($ovh_appkey, $ovh_appsecret, $ovh_consumerkey, $ovh_smssender)
+    public function __construct($ovh_appkey, $ovh_appsecret, $ovh_consumerkey, $ovh_smssender, $ovh_account = null)
     {
          $this->ovh_appkey = $ovh_appkey;
          $this->ovh_appsecret = $ovh_appsecret;
          $this->ovh_consumerkey = $ovh_consumerkey;
          $this->ovh_smssender = $ovh_smssender;
+         $this->ovh_account = $ovh_account;
     }
 
 
@@ -75,8 +78,11 @@ class smsOVH
                              $consumer_key );
 
         // Set the account you will use
-        $accounts = $ovh->get('/sms');
-        $account = $accounts[0];
+        $account = $this->ovh_account;
+        if ($account === null) {
+            $accounts = $ovh->get('/sms');
+            $account = $accounts[0];
+        }
 
         // Get declared senders
         $sender=NULL;
