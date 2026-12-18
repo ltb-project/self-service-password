@@ -66,10 +66,11 @@ class InternalCaptcha
 
         $captcha_html ='
         <div class="row mb-3">
-            <div class="col-sm-4 col-form-label text-end captcha">
+            <div class="col-sm-3 col-form-label text-end captcha">
                 <img src="'.$this->generate_captcha_challenge().'" alt="captcha" />
                 <i id="captcha-refresh" class="fa fa-fw fa-refresh"></i>
             </div>
+            <label for="confirmpassword" class="col-sm-1 col-form-label text-end">'.$messages["captcha"].'</label>
             <div class="col-sm-8">
                 <div class="input-group">
                     <span class="input-group-text"><i class="fa fa-fw fa-check-circle"></i></span>
