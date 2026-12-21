@@ -27,6 +27,10 @@ function createSMSInstance($sms_api_lib, $config)
     foreach ($constructorParams AS $param) {
         if(!isset($config[$param->name]))
         {
+            if ($param->isDefaultValueAvailable()) {
+                array_push($params, $param->getDefaultValue());
+                continue;
+            }
             error_log("Error: Missing param $param->name in $sms_api_lib");
             exit(1);
         }
