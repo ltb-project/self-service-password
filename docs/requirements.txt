@@ -5,4 +5,4 @@ sphinx-rtd-theme==1.2.0
 sphinxcontrib-jquery
 sphinxcontrib.openapi==0.7.0
 mistune<3.0,>=0.8.4
-docutils==0.18.1
+docutils==0.23.1
